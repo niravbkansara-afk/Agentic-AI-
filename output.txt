@@ -1,0 +1,115 @@
+﻿Hello there, nice to meet!
+======================================================================
+Task 1 - Summarise
+------------------------------ BASIC ------------------------------
+The reviewer received a slightly damaged box and a oneΓÇæday delayed delivery, but the mixer grinder works wellΓÇöit's powerful, grinds idli batter smoothly, and isnΓÇÖt overly noisy. The lid is a bit hard to open, and customer care was polite about the delay. Overall, theyΓÇÖre satisfied and would purchase from the brand again.
+---------------------------- STRUCTURED ----------------------------
+Overall feeling: Positive  
+Good points:
+- Works perfectly, powerful and smooth grinding  
+- Not too noisy  
+- Polite customer care  
+
+Problems:
+- Delivery arrived one day late  
+- Box slightly damaged  
+- Lid is tight to open  
+
+One-line summary: Product performs well despite minor delivery delay, box damage, and tight lid; overall satisfied.
+======================================================================
+Task 2 - Classify ticket 1
+------------------------------ BASIC ------------------------------
+**Category:** Billing ΓÇô Duplicate Charge / Refund Request
+---------------------------- STRUCTURED ----------------------------
+{"category": "Billing", "priority": "High", "reason": "Customer was double-charged and requests a refund, indicating a monetary loss."}
+======================================================================
+Task 2 - Classify ticket 2
+------------------------------ BASIC ------------------------------
+**Category:** ShippingΓÇ»/ΓÇ»Delivery ΓÇô Late Parcel (5ΓÇæday delay, no response)
+---------------------------- STRUCTURED ----------------------------
+{"category": "Delivery", "priority": "Medium", "reason": "Parcel is delayed and no response, indicating an order problem"}
+======================================================================
+Task 2 - Classify ticket 3
+------------------------------ BASIC ------------------------------
+**Ticket Classification:**ΓÇ»*Shipping / Delivery ΓÇô Change Delivery Address*
+---------------------------- STRUCTURED ----------------------------
+{"category": "Delivery", "priority": "Medium", "reason": "User asks how to modify the delivery address, which relates to the delivery of an order."}
+======================================================================
+Task 3 - Extract
+------------------------------ BASIC ------------------------------
+**Extracted Details**
+
+```json
+{
+  "invoice_number": "INV-2045",
+  "invoice_date": "2026-11-25",
+  "seller": "Sri Balaji Traders",
+  "items": [
+    {
+      "description": "A4 paper",
+      "quantity": 20,
+      "unit": "boxes",
+      "unit_price": 250,
+      "currency": "Rs",
+      "line_total": 5000
+    },
+    {
+      "description": "Printer cartridges",
+      "quantity": 5,
+      "unit": "pieces",
+      "unit_price": 900,
+      "currency": "Rs",
+      "line_total": 4500
+    }
+  ],
+  "total_amount": {
+    "value": 9500,
+    "currency": "Rs"
+  },
+  "payment_terms": "Pay within 15 days"
+}
+```
+---------------------------- STRUCTURED ----------------------------
+{
+  "invoice_number": "INV-2045",
+  "vendor": "Sri Balaji Traders",
+  "date": "2026-11-25",
+  "items": [
+    {
+      "name": "A4 paper",
+      "quantity": 20,
+      "price_each": 250
+    },
+    {
+      "name": "printer cartridges",
+      "quantity": 5,
+      "price_each": 900
+    }
+  ],
+  "total": 9500,
+  "payment_days": 15
+}
+Saved comparison_groq.csv
+                         Task  ...  Structured is JSON?
+0          Task 1 - Summarise  ...                False
+1  Task 2 - Classify ticket 1  ...                 True
+2  Task 2 - Classify ticket 2  ...                 True
+3  Task 2 - Classify ticket 3  ...                 True
+4            Task 3 - Extract  ...                 True
+
+[5 rows x 5 columns]
+{'order_id': 'ORD-102', 'item': 'A4 paper (20 boxes)', 'status': 'Out for delivery', 'date': '2026-12-03'}
+
+≡ƒæñ USER: Where is my order ORD-102?
+≡ƒ¢á∩╕Å  Model wants: get_order_status({'order_id': 'ORD-102'})
+≡ƒôª Function result: {'order_id': 'ORD-102', 'item': 'A4 paper (20 boxes)', 'status': 'Out for delivery', 'date': '2026-12-03'}
+≡ƒñû ANSWER: Your order **ORDΓÇæ102** (A4 paper ΓÇô 20 boxes) is currently **out for delivery** and is expected to arrive today,ΓÇ»2026ΓÇæ12ΓÇæ03. If you donΓÇÖt receive it by the end of the day, feel free to let me know and IΓÇÖll investigate further.
+
+≡ƒæñ USER: Please check order ORD-999
+≡ƒ¢á∩╕Å  Model wants: get_order_status({'order_id': 'ORD-999'})
+≡ƒôª Function result: {'order_id': 'ORD-999', 'error': 'Order not found'}
+≡ƒñû ANSWER: IΓÇÖm sorry, but I couldnΓÇÖt locate an order with the ID **ORD-999** in our system. Could you please doubleΓÇæcheck the order number and let me know the correct one? IΓÇÖll be happy to look it up for you.
+
+≡ƒæñ USER: Write a one-line thank-you message for fast delivery.
+≡ƒñû Model decided: no tool needed
+≡ƒñû ANSWER: Thank you for the lightningΓÇæfast delivery! ≡ƒÜÇ
