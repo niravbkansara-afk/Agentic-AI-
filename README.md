@@ -8,3 +8,4 @@ Each assignment is in its own branch. Click to open:
 | 1 | LLM Chatbot (Groq + Streamlit) | [Day-1---LLM-Chatbot](../../tree/Day-1---LLM-Chatbot) |
 | 2 | Prompts & Tool Calling | [Day-2---Tool-Calling](../../tree/Day-2---Tool-Calling) |
 | 3 | Agent that decides when to use a tool | [Day-3---Ai-Agent](../../tree/Day-3---Ai-Agent) |
+| 4 | RAG pipeline over my training notes (Gemini + Groq) | [Day-4---RAG-Pipeline](../../tree/Day-4---RAG-Pipeline) |
