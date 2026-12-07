@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Why did my prompt tokens grow from 114 to 188 to 246 in the Day 1 test?",
+    "expected_source": "day1_llm_basics.md"
+  },
+  {
+    "question": "What does temperature control, and what value did I use in my chatbot?",
+    "expected_source": "day1_llm_basics.md"
+  },
+  {
+    "question": "Which error did I get with the llama-3.3-70b-versatile model and how did I fix it?",
+    "expected_source": "day1_llm_basics.md"
+  },
+  {
+    "question": "What does it mean that the LLM API is stateless?",
+    "expected_source": "day1_llm_basics.md"
+  },
+  {
+    "question": "What is few-shot prompting?",
+    "expected_source": "day2_prompts_tool_calling.md"
+  },
+  {
+    "question": "In tool calling, who actually runs the tool: the model or my code?",
+    "expected_source": "day2_prompts_tool_calling.md"
+  },
+  {
+    "question": "Which two tools did my Day 3 agent have?",
+    "expected_source": "day3_ai_agents.md"
+  },
+  {
+    "question": "Why does an agent loop need a maximum number of steps?",
+    "expected_source": "day3_ai_agents.md"
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "expected_source": null
+  },
+  {
+    "question": "What was the score of yesterday's cricket match?",
+    "expected_source": null
+  }
+]
