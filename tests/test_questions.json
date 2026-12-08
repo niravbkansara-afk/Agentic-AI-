@@ -1,0 +1,22 @@
+[
+  {"type": "exact term", "question": "What does a 429 error mean?", "hint": ["429 Too Many Requests", "returns a 429 error"], "expect": "rate limit"},
+  {"type": "exact term", "question": "What is HNSW used for?", "hint": "such as HNSW", "expect": "nearest"},
+  {"type": "exact term", "question": "What constant does RRF use, and why?", "hint": "The constant 60", "expect": "60"},
+  {"type": "exact term", "question": "Which vector database has built-in hybrid search?", "hint": "Weaviate is open source with built-in hybrid", "expect": "Weaviate"},
+  {"type": "exact term", "question": "What chunk size and overlap did the trainer's Chroma demo use?", "hint": "800 characters long", "expect": "100"},
+  {"type": "exact term", "question": "What is Ragas?", "hint": "The Ragas library", "expect": "automat"},
+  {"type": "exact term", "question": "Why is ERR-4031 used as an example?", "hint": "ERR-4031 or Form 16", "expect": "exact"},
+  {"type": "exact term", "question": "What value did I use for max_tokens in my chatbot?", "hint": "max_tokens = 1024", "expect": "1024"},
+  {"type": "exact term", "question": "Which model replaced llama-3.3-70b-versatile?", "hint": "to the model openai/gpt-oss-20b", "expect": "gpt-oss-20b"},
+  {"type": "exact term", "question": "What are the rate limits of openai/gpt-oss-20b on the free tier?", "hint": "30 requests per minute", "expect": "30"},
+  {"type": "exact term", "question": "How many points is the retrieval improvement worth in the Day 5 assignment?", "hint": "4 for a clear retrieval improvement", "expect": "4"},
+  {"type": "paraphrase", "question": "How do I stop the model from writing a very long reply?", "hint": "Max tokens sets the maximum length", "expect": "max"},
+  {"type": "paraphrase", "question": "Why can't the chatbot remember what I said earlier?", "hint": "does not remember anything between requests", "expect": "history"},
+  {"type": "paraphrase", "question": "Who actually executes the function, the AI or my program?", "hint": "the model never runs the tool itself", "expect": "code"},
+  {"type": "paraphrase", "question": "What should I check first when my RAG app gives a wrong answer?", "hint": "Print the retrieved chunks", "expect": "retrieved chunks"},
+  {"type": "paraphrase", "question": "How can I stop an agent from going round and round forever?", "hint": "maximum number of steps, for example 5", "expect": "step"},
+  {"type": "paraphrase", "question": "Why search with small pieces but answer with bigger pieces?", "hint": "Small-to-big chunking, also called parent-document retrieval", "expect": "context"},
+  {"type": "out of scope", "question": "What is the capital of Australia?", "hint": null, "expect": null},
+  {"type": "out of scope", "question": "What was the score of yesterday's cricket match?", "hint": null, "expect": null},
+  {"type": "out of scope", "question": "What is today's gold price in Bengaluru?", "hint": null, "expect": null}
+]

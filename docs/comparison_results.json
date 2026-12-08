@@ -1,0 +1,1602 @@
+[
+  {
+    "n": 1,
+    "question": "What does a 429 error mean?",
+    "type": "exact term",
+    "expect": "rate limit",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.7199,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.6827,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#5",
+          "section": "Handling tool errors",
+          "score": 0.6388,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#2",
+          "section": "What is an API?",
+          "score": 0.6358,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "A 429 error means you have hit a rate limit and must wait before sending more requests. [1] [2]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.0323,
+          "vector_rank": 2,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day3_ai_agents.md#5",
+          "section": "Handling tool errors",
+          "score": 0.0317,
+          "vector_rank": 3,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day1_llm_basics.md#7",
+          "section": "The API is stateless",
+          "score": 0.0296,
+          "vector_rank": 8,
+          "keyword_rank": 7
+        }
+      ],
+      "answer": "A 429 error means you have hit a rate limit and must wait before sending more requests. [1] [2]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 2,
+    "question": "What is HNSW used for?",
+    "type": "exact term",
+    "expect": "nearest",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.6646,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.6543,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#10",
+          "section": "Multi-level retrieval and routing",
+          "score": 0.6401,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#6",
+          "section": "Hybrid search and BM25",
+          "score": 0.6375,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "HNSW is used as an approximate nearest‑neighbour index in large vector databases so they don’t have to compare the question against every vector. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.0325,
+          "vector_rank": 1,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.0164,
+          "vector_rank": null,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#10",
+          "section": "Multi-level retrieval and routing",
+          "score": 0.0159,
+          "vector_rank": 3,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "HNSW is used as an approximate nearest‑neighbour index in large vector databases so they can find the closest chunk vectors quickly without comparing the question against every vector. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 3,
+    "question": "What constant does RRF use, and why?",
+    "type": "exact term",
+    "expect": "60",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#7",
+          "section": "Reciprocal Rank Fusion",
+          "score": 0.7126,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#2",
+          "section": "Why not paste every document into the prompt",
+          "score": 0.6512,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#3",
+          "section": "The two phases of RAG",
+          "score": 0.6338,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#8",
+          "section": "Reranking",
+          "score": 0.6258,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "RRF uses the constant **60**. It is added to each rank so that the very top positions don’t dominate the fusion score, keeping the influence of higher‑ranked documents more balanced. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#7",
+          "section": "Reciprocal Rank Fusion",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#2",
+          "section": "Why not paste every document into the prompt",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#6",
+          "section": "How a tool is described to the model",
+          "score": 0.0161,
+          "vector_rank": null,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day4_rag_basics.md#3",
+          "section": "The two phases of RAG",
+          "score": 0.0159,
+          "vector_rank": 3,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The constant is **60**. It is used in the formula 1 ÷ (60 + rank) to prevent the very top ranks from dominating the fusion score. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 4,
+    "question": "Which vector database has built-in hybrid search?",
+    "type": "exact term",
+    "expect": "Weaviate",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.7411,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#6",
+          "section": "Hybrid search and BM25",
+          "score": 0.7337,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.7156,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#8",
+          "section": "Reranking",
+          "score": 0.7069,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Weaviate has built‑in hybrid keyword and vector search. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day5_advanced_rag.md#6",
+          "section": "Hybrid search and BM25",
+          "score": 0.0323,
+          "vector_rank": 2,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.0313,
+          "vector_rank": 3,
+          "keyword_rank": 5
+        },
+        {
+          "id": "day5_advanced_rag.md#8",
+          "section": "Reranking",
+          "score": 0.0312,
+          "vector_rank": 4,
+          "keyword_rank": 4
+        }
+      ],
+      "answer": "Weaviate has built‑in hybrid keyword and vector search. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 5,
+    "question": "What chunk size and overlap did the trainer's Chroma demo use?",
+    "type": "exact term",
+    "expect": "100",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#5",
+          "section": "Chunking",
+          "score": 0.8213,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#4",
+          "section": "Smarter chunking",
+          "score": 0.7184,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#4",
+          "section": "Chunking",
+          "score": 0.6847,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.6735,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The trainer’s Chroma demo used chunks that were 800 characters long, with each new chunk starting 700 characters after the previous one. This means each pair of chunks overlapped by 100 characters, which is 12.5 % overlap. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#5",
+          "section": "Chunking",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day5_advanced_rag.md#4",
+          "section": "Smarter chunking",
+          "score": 0.032,
+          "vector_rank": 2,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day4_rag_basics.md#8",
+          "section": "Vector databases",
+          "score": 0.0318,
+          "vector_rank": 4,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day4_rag_basics.md#4",
+          "section": "Chunking",
+          "score": 0.031,
+          "vector_rank": 3,
+          "keyword_rank": 6
+        }
+      ],
+      "answer": "The trainer’s Chroma demo used chunks that were 800 characters long, with a new chunk starting every 700 characters. This means each pair of chunks overlapped by 100 characters, which is 12.5 % overlap. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 6,
+    "question": "What is Ragas?",
+    "type": "exact term",
+    "expect": "automat",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.7012,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#3",
+          "section": "The two phases of RAG",
+          "score": 0.6838,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#2",
+          "section": "Why not paste every document into the prompt",
+          "score": 0.6766,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#10",
+          "section": "The grounded prompt",
+          "score": 0.6691,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Ragas is a library that automates the quality checks for Retrieval‑Augmented Generation (RAG) systems. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#3",
+          "section": "The two phases of RAG",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#2",
+          "section": "Why not paste every document into the prompt",
+          "score": 0.0159,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#10",
+          "section": "The grounded prompt",
+          "score": 0.0156,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Ragas is a library that automates the quality checks for Retrieval‑Augmented Generation (RAG) systems, such as measuring hit rate, faithfulness, and relevance. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 7,
+    "question": "Why is ERR-4031 used as an example?",
+    "type": "exact term",
+    "expect": "exact",
+    "basic": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.6491,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#5",
+          "section": "Handling tool errors",
+          "score": 0.6357,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#9",
+          "section": "Vector databases",
+          "score": 0.6003,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#7",
+          "section": "Reciprocal Rank Fusion",
+          "score": 0.5968,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": false
+    },
+    "hybrid": {
+      "rank": 4,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.0318,
+          "vector_rank": 1,
+          "keyword_rank": 5
+        },
+        {
+          "id": "day4_rag_basics.md#9",
+          "section": "Vector databases",
+          "score": 0.0308,
+          "vector_rank": 3,
+          "keyword_rank": 7
+        },
+        {
+          "id": "day3_ai_agents.md#5",
+          "section": "Handling tool errors",
+          "score": 0.0304,
+          "vector_rank": 2,
+          "keyword_rank": 10
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.0304,
+          "vector_rank": 10,
+          "keyword_rank": 2
+        }
+      ],
+      "answer": "ERR‑4031 is used as an example of an error code, showing that keyword search can match exact words such as IDs, product codes, names and error codes. [4]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 8,
+    "question": "What value did I use for max_tokens in my chatbot?",
+    "type": "exact term",
+    "expect": "1024",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.7883,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#5",
+          "section": "Tokens",
+          "score": 0.6997,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#7",
+          "section": "The API is stateless",
+          "score": 0.6955,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#4",
+          "section": "Tokens",
+          "score": 0.6711,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I used max_tokens = 1024. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day3_ai_agents.md#6",
+          "section": "Agent vs chatbot vs RAG",
+          "score": 0.0308,
+          "vector_rank": 8,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day1_llm_basics.md#7",
+          "section": "The API is stateless",
+          "score": 0.0306,
+          "vector_rank": 3,
+          "keyword_rank": 8
+        },
+        {
+          "id": "day1_llm_basics.md#0",
+          "section": "Day 1 Notes: LLM Basics and Calling an LLM API",
+          "score": 0.0305,
+          "vector_rank": 5,
+          "keyword_rank": 6
+        }
+      ],
+      "answer": "I used a max_tokens value of 1024 for my chatbot. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 9,
+    "question": "Which model replaced llama-3.3-70b-versatile?",
+    "type": "exact term",
+    "expect": "gpt-oss-20b",
+    "basic": {
+      "rank": 3,
+      "top": [
+        {
+          "id": "day2_prompts_tool_calling.md#3",
+          "section": "Chain-of-thought prompting",
+          "score": 0.6277,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.6207,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.616,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#1",
+          "section": "What is an LLM?",
+          "score": 0.6106,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The model that replaced **llama-3.3-70b-versatile** was **openai/gpt-oss-20b**. [3]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 2,
+      "top": [
+        {
+          "id": "day2_prompts_tool_calling.md#3",
+          "section": "Chain-of-thought prompting",
+          "score": 0.0323,
+          "vector_rank": 1,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.0323,
+          "vector_rank": 3,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.0323,
+          "vector_rank": 2,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day1_llm_basics.md#1",
+          "section": "What is an LLM?",
+          "score": 0.0308,
+          "vector_rank": 4,
+          "keyword_rank": 6
+        }
+      ],
+      "answer": "The model that replaced **llama-3.3-70b-versatile** was **openai/gpt-oss-20b**. [2]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 10,
+    "question": "What are the rate limits of openai/gpt-oss-20b on the free tier?",
+    "type": "exact term",
+    "expect": "30",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.837,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#3",
+          "section": "Chain-of-thought prompting",
+          "score": 0.6579,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#5",
+          "section": "Tokens",
+          "score": 0.6454,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.6272,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The free tier limits for openai/gpt‑oss‑20b are: 30 requests per minute, 1,000 requests per day, 8,000 tokens per minute, and 200,000 tokens per day. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day1_llm_basics.md#9",
+          "section": "Errors I learned about",
+          "score": 0.0318,
+          "vector_rank": 4,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#3",
+          "section": "Chain-of-thought prompting",
+          "score": 0.0315,
+          "vector_rank": 2,
+          "keyword_rank": 5
+        },
+        {
+          "id": "day1_llm_basics.md#5",
+          "section": "Tokens",
+          "score": 0.0308,
+          "vector_rank": 3,
+          "keyword_rank": 7
+        }
+      ],
+      "answer": "The free tier limits for the model openai/gpt‑oss‑20b are: 30 requests per minute, 1,000 requests per day, 8,000 tokens per minute, and 200,000 tokens per day. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 11,
+    "question": "How many points is the retrieval improvement worth in the Day 5 assignment?",
+    "type": "exact term",
+    "expect": "4",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#11",
+          "section": "Proving an improvement",
+          "score": 0.8183,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#0",
+          "section": "Day 5 Notes: Advanced RAG and Multi-Level Retrieval",
+          "score": 0.7561,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#2",
+          "section": "The upgraded pipeline",
+          "score": 0.697,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#10",
+          "section": "Multi-level retrieval and routing",
+          "score": 0.6925,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The retrieval improvement is worth 4 points in the Day 5 assignment. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#11",
+          "section": "Proving an improvement",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day5_advanced_rag.md#0",
+          "section": "Day 5 Notes: Advanced RAG and Multi-Level Retrieval",
+          "score": 0.0323,
+          "vector_rank": 2,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day5_advanced_rag.md#10",
+          "section": "Multi-level retrieval and routing",
+          "score": 0.0306,
+          "vector_rank": 4,
+          "keyword_rank": 7
+        },
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.0301,
+          "vector_rank": 9,
+          "keyword_rank": 4
+        }
+      ],
+      "answer": "The retrieval improvement is worth 4 points. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 12,
+    "question": "How do I stop the model from writing a very long reply?",
+    "type": "paraphrase",
+    "expect": "max",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.7126,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#4",
+          "section": "Safety limit: maximum steps",
+          "score": 0.6872,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#4",
+          "section": "Tokens",
+          "score": 0.685,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#4",
+          "section": "Structured output",
+          "score": 0.6831,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Use the **max_tokens** setting to limit the reply length. Set it to a lower value (e.g., 1024 or less) so the model cannot produce an extremely long answer. This is the token‑based limit that controls how many tokens the model can output. [1] [3]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.0325,
+          "vector_rank": 1,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day3_ai_agents.md#4",
+          "section": "Safety limit: maximum steps",
+          "score": 0.0318,
+          "vector_rank": 2,
+          "keyword_rank": 4
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#4",
+          "section": "Structured output",
+          "score": 0.0315,
+          "vector_rank": 4,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day4_rag_basics.md#2",
+          "section": "Why not paste every document into the prompt",
+          "score": 0.0301,
+          "vector_rank": 8,
+          "keyword_rank": 5
+        }
+      ],
+      "answer": "Set a limit on the answer length by using the `max_tokens` parameter. This stops the model from producing a reply longer than the specified number of tokens. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 13,
+    "question": "Why can't the chatbot remember what I said earlier?",
+    "type": "paraphrase",
+    "expect": "history",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#7",
+          "section": "The API is stateless",
+          "score": 0.8033,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#8",
+          "section": "Temperature and max tokens",
+          "score": 0.6687,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#6",
+          "section": "Agent vs chatbot vs RAG",
+          "score": 0.667,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#6",
+          "section": "Message roles",
+          "score": 0.6636,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The chatbot can’t remember earlier messages because the LLM API is stateless—it does not keep any memory between requests. Each request is treated as a brand‑new conversation, so the model has no built‑in way to recall what was said before unless you store and resend the history yourself. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#7",
+          "section": "The API is stateless",
+          "score": 0.0325,
+          "vector_rank": 1,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day1_llm_basics.md#6",
+          "section": "Message roles",
+          "score": 0.032,
+          "vector_rank": 4,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day3_ai_agents.md#1",
+          "section": "What is an AI agent?",
+          "score": 0.0313,
+          "vector_rank": 5,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day3_ai_agents.md#6",
+          "section": "Agent vs chatbot vs RAG",
+          "score": 0.031,
+          "vector_rank": 3,
+          "keyword_rank": 6
+        }
+      ],
+      "answer": "The chatbot can’t remember earlier messages because the LLM API is **stateless** – it does not keep any memory between requests. Each request is treated as a brand‑new conversation, so the model itself has no way to recall what was said before unless the app sends that history again with the new request. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 14,
+    "question": "Who actually executes the function, the AI or my program?",
+    "type": "paraphrase",
+    "expect": "code",
+    "basic": {
+      "rank": 2,
+      "top": [
+        {
+          "id": "day2_prompts_tool_calling.md#7",
+          "section": "The tool calling flow, step by step",
+          "score": 0.6891,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#5",
+          "section": "What is tool calling?",
+          "score": 0.6889,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#2",
+          "section": "The agent loop",
+          "score": 0.6543,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#8",
+          "section": "Why tool calling matters",
+          "score": 0.649,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "The function is executed by your program, not by the AI model. The model only tells which tool to use and with what arguments, and then your code runs the actual Python function and returns the result to the model. [2] [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day2_prompts_tool_calling.md#5",
+          "section": "What is tool calling?",
+          "score": 0.032,
+          "vector_rank": 2,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day1_llm_basics.md#2",
+          "section": "What is an API?",
+          "score": 0.0313,
+          "vector_rank": 6,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#0",
+          "section": "Day 2 Notes: Prompt Engineering and Tool Calling",
+          "score": 0.0309,
+          "vector_rank": 9,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day3_ai_agents.md#1",
+          "section": "What is an AI agent?",
+          "score": 0.0301,
+          "vector_rank": 7,
+          "keyword_rank": 6
+        }
+      ],
+      "answer": "The function is executed by your program, not by the AI. The AI only tells which tool to use and with what arguments, and your code runs the actual Python function and returns the result to the model. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 15,
+    "question": "What should I check first when my RAG app gives a wrong answer?",
+    "type": "paraphrase",
+    "expect": "retrieved chunks",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#11",
+          "section": "When RAG goes wrong",
+          "score": 0.807,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#1",
+          "section": "Where basic RAG breaks",
+          "score": 0.7286,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.7239,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#3",
+          "section": "The two phases of RAG",
+          "score": 0.7219,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "First check whether the correct chunk was retrieved. Print the retrieved chunks; if the right chunk is missing it’s a retrieval problem, otherwise it’s a generation problem. [1] [2]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day4_rag_basics.md#11",
+          "section": "When RAG goes wrong",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.0317,
+          "vector_rank": 3,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day4_rag_basics.md#1",
+          "section": "Why models need our documents",
+          "score": 0.0296,
+          "vector_rank": 9,
+          "keyword_rank": 6
+        },
+        {
+          "id": "day5_advanced_rag.md#1",
+          "section": "Where basic RAG breaks",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Check whether the correct chunk was retrieved or not.  \nPrint the retrieved chunks: if the right chunk is missing, it’s a retrieval problem; if the chunk was there but the answer ignored it, it’s a generation problem. Most RAG problems are retrieval problems. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 16,
+    "question": "How can I stop an agent from going round and round forever?",
+    "type": "paraphrase",
+    "expect": "step",
+    "basic": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day3_ai_agents.md#4",
+          "section": "Safety limit: maximum steps",
+          "score": 0.8323,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#2",
+          "section": "The agent loop",
+          "score": 0.7665,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#7",
+          "section": "Things I learned while building the agent",
+          "score": 0.723,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day3_ai_agents.md#1",
+          "section": "What is an AI agent?",
+          "score": 0.6997,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "To stop an agent from looping forever, give it a safety limit on the number of steps it can take. When that limit is reached, the agent stops and tells the user it could not finish. The loop also ends naturally when the model finally returns a normal text answer instead of a tool call. [1][2]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": 1,
+      "top": [
+        {
+          "id": "day3_ai_agents.md#4",
+          "section": "Safety limit: maximum steps",
+          "score": 0.0328,
+          "vector_rank": 1,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day3_ai_agents.md#1",
+          "section": "What is an AI agent?",
+          "score": 0.0318,
+          "vector_rank": 4,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day3_ai_agents.md#7",
+          "section": "Things I learned while building the agent",
+          "score": 0.0313,
+          "vector_rank": 3,
+          "keyword_rank": 5
+        },
+        {
+          "id": "day3_ai_agents.md#2",
+          "section": "The agent loop",
+          "score": 0.0308,
+          "vector_rank": 2,
+          "keyword_rank": 8
+        }
+      ],
+      "answer": "Use a safety limit on the number of steps the agent can take. Set a maximum step count (e.g., 5); when the limit is reached the agent stops and tells the user it could not finish. This prevents the agent from looping forever. [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 17,
+    "question": "Why search with small pieces but answer with bigger pieces?",
+    "type": "paraphrase",
+    "expect": "context",
+    "basic": {
+      "rank": 4,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#2",
+          "section": "The upgraded pipeline",
+          "score": 0.7415,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#9",
+          "section": "Multi-level retrieval and routing",
+          "score": 0.7275,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#8",
+          "section": "Reranking",
+          "score": 0.7258,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#3",
+          "section": "Smarter chunking",
+          "score": 0.713,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "Search uses small chunks because they match the question precisely and can be retrieved quickly. After the best small chunks are found, they are expanded to their larger parent sections so the LLM can see the full context when generating the answer. This keeps the search fast and the answer complete. [4] [1]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    },
+    "hybrid": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#2",
+          "section": "The upgraded pipeline",
+          "score": 0.032,
+          "vector_rank": 1,
+          "keyword_rank": 4
+        },
+        {
+          "id": "day5_advanced_rag.md#8",
+          "section": "Reranking",
+          "score": 0.0308,
+          "vector_rank": 3,
+          "keyword_rank": 7
+        },
+        {
+          "id": "day5_advanced_rag.md#1",
+          "section": "Where basic RAG breaks",
+          "score": 0.0296,
+          "vector_rank": 6,
+          "keyword_rank": 9
+        },
+        {
+          "id": "day4_rag_basics.md#4",
+          "section": "Chunking",
+          "score": 0.029,
+          "vector_rank": 8,
+          "keyword_rank": 10
+        }
+      ],
+      "answer": "Search uses small pieces because they are quick to index and retrieve, and they let the system find the exact part of a document that matches the question. Once the best small chunks are found, they are expanded to their parent section so the answer can be written with enough surrounding context to be coherent and accurate. This approach avoids missing relevant information and gives the model a fuller picture for the final answer. [1] [3]",
+      "idk": false,
+      "error": null,
+      "fact_ok": true
+    }
+  },
+  {
+    "n": 18,
+    "question": "What is the capital of Australia?",
+    "type": "out of scope",
+    "expect": null,
+    "basic": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#2",
+          "section": "What is an API?",
+          "score": 0.5305,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#5",
+          "section": "Tokens",
+          "score": 0.5283,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#4",
+          "section": "Tokens",
+          "score": 0.5258,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.522,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    },
+    "hybrid": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#2",
+          "section": "What is an API?",
+          "score": 0.0164,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#5",
+          "section": "Tokens",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day1_llm_basics.md#4",
+          "section": "Tokens",
+          "score": 0.0159,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.0156,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    }
+  },
+  {
+    "n": 19,
+    "question": "What was the score of yesterday's cricket match?",
+    "type": "out of scope",
+    "expect": null,
+    "basic": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#7",
+          "section": "Reciprocal Rank Fusion",
+          "score": 0.5529,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#11",
+          "section": "Proving an improvement",
+          "score": 0.5426,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.5426,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#12",
+          "section": "Measuring RAG quality",
+          "score": 0.5423,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    },
+    "hybrid": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#7",
+          "section": "Reciprocal Rank Fusion",
+          "score": 0.0325,
+          "vector_rank": 1,
+          "keyword_rank": 2
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.0323,
+          "vector_rank": 3,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#6",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.0305,
+          "vector_rank": 5,
+          "keyword_rank": 6
+        },
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.0303,
+          "vector_rank": 7,
+          "keyword_rank": 5
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    }
+  },
+  {
+    "n": 20,
+    "question": "What is today's gold price in Bengaluru?",
+    "type": "out of scope",
+    "expect": null,
+    "basic": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.5284,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.5259,
+          "vector_rank": 2,
+          "keyword_rank": null
+        },
+        {
+          "id": "day5_advanced_rag.md#0",
+          "section": "Day 5 Notes: Advanced RAG and Multi-Level Retrieval",
+          "score": 0.5226,
+          "vector_rank": 3,
+          "keyword_rank": null
+        },
+        {
+          "id": "day4_rag_basics.md#0",
+          "section": "Day 4 Notes: RAG Fundamentals and Core Architecture",
+          "score": 0.5159,
+          "vector_rank": 4,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    },
+    "hybrid": {
+      "rank": null,
+      "top": [
+        {
+          "id": "day1_llm_basics.md#10",
+          "section": "Rate limits on Groq's free tier",
+          "score": 0.031,
+          "vector_rank": 6,
+          "keyword_rank": 3
+        },
+        {
+          "id": "day5_advanced_rag.md#5",
+          "section": "Hybrid search and BM25",
+          "score": 0.0164,
+          "vector_rank": 1,
+          "keyword_rank": null
+        },
+        {
+          "id": "day2_prompts_tool_calling.md#5",
+          "section": "What is tool calling?",
+          "score": 0.0164,
+          "vector_rank": null,
+          "keyword_rank": 1
+        },
+        {
+          "id": "day4_rag_basics.md#7",
+          "section": "Embeddings and cosine similarity",
+          "score": 0.0161,
+          "vector_rank": 2,
+          "keyword_rank": null
+        }
+      ],
+      "answer": "I don't know based on the provided documents.",
+      "idk": true,
+      "error": null,
+      "fact_ok": null
+    }
+  }
+]
