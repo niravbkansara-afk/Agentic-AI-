@@ -11,3 +11,4 @@ Each assignment is in its own branch. Click to open:
 | 4 | RAG pipeline over my training notes (Gemini + Groq) | [Day-4---RAG-Pipeline](../../tree/Day-4---RAG-Pipeline) |
 | 5 | Advanced RAG: hybrid search (BM25 + RRF) with before/after comparison | [Day-5---Advanced-RAG](../../tree/Day-5---Advanced-RAG) |
 | 6 | MCP server (RAG search tool) + Groq agent client | [Day-6---MCP-Server](../../tree/Day-6---MCP-Server) |
+| 7 | Multi-step agent workflow (LangGraph): decisions, retry, fallback, escalation | [Day-7---Agent-Workflow](../../tree/Day-7---Agent-Workflow) |
