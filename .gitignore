@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Built vector database (rebuild with: python ingest.py)
+vector_db/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Day 9: local logs, saved memory and raw evaluation runs stay on my laptop
+logs/
+memory_store/

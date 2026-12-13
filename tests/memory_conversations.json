@@ -1,0 +1,11 @@
+[
+  {"name": "RRF follow-up",
+   "turns": [{"user": "What is Reciprocal Rank Fusion?"},
+             {"user": "What constant does it use?", "expect_any": ["60"]}]},
+  {"name": "429 follow-up",
+   "turns": [{"user": "What does a 429 error mean?"},
+             {"user": "So what should I do when I get one?", "expect_any": ["wait", "retry", "backoff"]}]},
+  {"name": "Groq limits follow-up",
+   "turns": [{"user": "What are the free-tier limits of openai/gpt-oss-20b on Groq?"},
+             {"user": "And how many tokens per minute is that?", "expect_any": ["8,000", "8000", "8 000"]}]}
+]
