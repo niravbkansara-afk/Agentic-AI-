@@ -13,3 +13,4 @@ Each assignment is in its own branch. Click to open:
 | 6 | MCP server (RAG search tool) + Groq agent client | [Day-6---MCP-Server](../../tree/Day-6---MCP-Server) |
 | 7 | Multi-step agent workflow (LangGraph): decisions, retry, fallback, escalation | [Day-7---Agent-Workflow](../../tree/Day-7---Agent-Workflow) |
 | 8 | Multi-agent team: Researcher → Analyst → Writer → Reviewer (LangGraph, contracts, limits) | [Day-8---Multi-Agent](../../tree/Day-8---Multi-Agent) |
+| 9 | Production-ready RAG: memory, evaluation, LangSmith observability, security | [Day-9---Production-Ready](../../tree/Day-9---Production-Ready) |
