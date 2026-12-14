@@ -14,4 +14,4 @@ Each assignment is in its own branch. Click to open:
 | 7 | Multi-step agent workflow (LangGraph): decisions, retry, fallback, escalation | [Day-7---Agent-Workflow](../../tree/Day-7---Agent-Workflow) |
 | 8 | Multi-agent team: Researcher → Analyst → Writer → Reviewer (LangGraph, contracts, limits) | [Day-8---Multi-Agent](../../tree/Day-8---Multi-Agent) |
 | 9 | Production-ready RAG: memory, evaluation, LangSmith observability, security | [Day-9---Production-Ready](../../tree/Day-9---Production-Ready) |
-| 10 | Final project: AI Interview Coach (all 10 days: agents, LangGraph, MCP, RAG, evals, security) | [Day-10---Final-Project](../../tree/Day-10---Final-Project) |
+| 10 | Final project: AI Interview Coach (all 10 days: agents, Lang Graph, MCP, RAG, security) | [Day-10---Final-Project](../../tree/Day-10---Final-Project) |
