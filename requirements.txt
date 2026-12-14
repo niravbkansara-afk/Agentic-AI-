@@ -1,0 +1,10 @@
+streamlit>=1.35
+pandas>=2.0
+langgraph>=1.0
+mcp>=2.3
+groq>=0.9
+langsmith>=0.3
+pydantic>=2.0
+python-dotenv>=1.0
+requests>=2.31
+numpy>=1.26

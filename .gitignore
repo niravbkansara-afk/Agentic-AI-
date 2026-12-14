@@ -1,0 +1,10 @@
+# secrets
+.env
+# environment
+venv/
+__pycache__/
+*.pyc
+# generated / personal data (rebuilt or private)
+vector_db/
+logs/
+data/progress/

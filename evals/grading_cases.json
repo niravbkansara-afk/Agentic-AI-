@@ -1,0 +1,20 @@
+[
+  {"band": "strong", "question": "What is RAG and why is it useful?", "key_points": ["retrieve relevant chunks", "LLM answers from them", "reduces hallucination / uses private data"],
+   "answer": "RAG means retrieval-augmented generation. Before the LLM answers, we search our own documents, usually split into chunks and stored as embeddings in a vector database, and retrieve the most relevant chunks. We put those chunks into the prompt and the LLM answers only from them, with citations. It is useful because the model can use private or recent data it was never trained on, and it hallucinates much less."},
+  {"band": "strong", "question": "What is hybrid search and why use it?", "key_points": ["vector search for meaning", "BM25 for exact keywords", "fuse with RRF"],
+   "answer": "Hybrid search runs two searches: vector search, which finds chunks with similar meaning, and BM25 keyword search, which is great for exact terms like error codes. The two ranked lists are merged with reciprocal rank fusion, which adds 1 divided by 60 plus the rank. You use it because pure vector search misses exact codes and pure keyword search misses paraphrases."},
+  {"band": "strong", "question": "What is the difference between an MCP server and an MCP client?", "key_points": ["server offers tools", "client lists and calls tools", "standard so tools are reusable"],
+   "answer": "An MCP server owns tools and offers them with names, descriptions and input schemas. An MCP client, like Claude Desktop or my Python agent, connects, lists the tools, shows them to its LLM, and calls a tool when the LLM asks. Because MCP is a standard, a tool is built once and any MCP client can use it, a bit like USB-C for AI tools."},
+  {"band": "ok", "question": "What is RAG and why is it useful?", "key_points": ["retrieve relevant chunks", "LLM answers from them", "reduces hallucination / uses private data"],
+   "answer": "RAG is when the AI looks at your documents before answering. It finds the relevant parts and then answers. It is useful for company data."},
+  {"band": "ok", "question": "What is hybrid search and why use it?", "key_points": ["vector search for meaning", "BM25 for exact keywords", "fuse with RRF"],
+   "answer": "Hybrid search uses both keyword search and vector search together, so you get better results than using only one of them."},
+  {"band": "ok", "question": "Why do AI agents need a stopping condition?", "key_points": ["agent loops think-act-observe", "could loop forever", "max steps / budget"],
+   "answer": "Because an agent works in a loop and it could keep going around, so we put a maximum number of steps."},
+  {"band": "weak", "question": "What is RAG and why is it useful?", "key_points": ["retrieve relevant chunks", "LLM answers from them", "reduces hallucination / uses private data"],
+   "answer": "RAG is a type of neural network that is trained on more data so that it becomes bigger and smarter than normal models."},
+  {"band": "weak", "question": "What is hybrid search and why use it?", "key_points": ["vector search for meaning", "BM25 for exact keywords", "fuse with RRF"],
+   "answer": "I think it is when you search on the internet and also in a database, I am not really sure about the details of it."},
+  {"band": "weak", "question": "What is the difference between an MCP server and an MCP client?", "key_points": ["server offers tools", "client lists and calls tools", "standard so tools are reusable"],
+   "answer": "MCP is a Microsoft certification program, the server is the exam computer and the client is the student laptop."}
+]

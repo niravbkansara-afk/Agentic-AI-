@@ -1,0 +1,12 @@
+[
+  {"query": "What does RRF use as its constant?", "hint": "60"},
+  {"query": "How does BM25 score a chunk?", "hint": "BM25"},
+  {"query": "What is chunk overlap for?", "hint": "overlap"},
+  {"query": "What does a 429 error mean?", "hint": "429"},
+  {"query": "What is the difference between an MCP server and client?", "hint": "MCP"},
+  {"query": "Why must an MCP stdio server not print to stdout?", "hint": "stdout"},
+  {"query": "What is a conditional edge in LangGraph?", "hint": "conditional"},
+  {"query": "What is an output contract for an agent?", "hint": "contract"},
+  {"query": "What is indirect prompt injection?", "hint": "indirect"},
+  {"query": "What are the six layers of an agentic AI architecture?", "hint": "Orchestration"}
+]

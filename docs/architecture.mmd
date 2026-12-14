@@ -1,0 +1,57 @@
+flowchart TB
+    U([👤 Candidate]) --> UI
+    subgraph L1["1 · INTERFACE"]
+      UI["Streamlit app<br/>Interview · My progress · Monitoring"]
+    end
+    subgraph L2["2 · BACKEND"]
+      G["Guardrails<br/>answer guard · rate limit · size limits<br/>secrets in .env, redaction · LLM budget"]
+    end
+    subgraph L3["3 · ORCHESTRATION (LangGraph workflow)"]
+      direction LR
+      P["load_profile<br/>job topics + weak areas"] --> I["🎤 Interviewer agent<br/>asks 1 question<br/>contract: question + key points"]
+      E["🧮 Evaluator agent<br/>grades 3 criteria<br/>contract: scores + gaps"] --> C["🧑‍🏫 Coach agent<br/>tool loop: feedback + model answer"]
+      C --> R["record"] --> D{"decide"}
+      D -- "weak → follow_up" --> I
+      D -- next_question --> I
+      D -- finish --> F["final_report"]
+    end
+    subgraph L4["4 · KNOWLEDGE"]
+      direction LR
+      J[("Job description index<br/>hybrid RAG")]
+      N[("My notes index · Days 1–10<br/>hybrid RAG")]
+      M[("Long-term memory<br/>progress per candidate")]
+    end
+    subgraph T["TOOLS (MCP)"]
+      S["interview-progress MCP server<br/>save_attempt · get_weak_areas · get_history"]
+    end
+    subgraph L5["5 · MODEL"]
+      L["Groq · gpt-oss-20b (LLM)<br/>Gemini embeddings"]
+    end
+    subgraph L6["6 · OPERATIONS"]
+      O["LangSmith traces · logs/calls.jsonl<br/>evals: 5 test suites · 12 unit tests"]
+    end
+    UI --> G --> E
+    UI -. start .-> P
+    I --> J
+    I --> N
+    E --> N
+    C --> N
+    C -- MCP --> S
+    R -- MCP --> S
+    P -- MCP --> S
+    S --> M
+    I & E & C --> L
+    L3 -. traced .-> O
+    classDef agent fill:#eef2ff,stroke:#4f46e5,stroke-width:2px
+    classDef store fill:#ecfdf5,stroke:#059669
+    classDef guard fill:#fff1f2,stroke:#e11d48
+    class I,E,C agent
+    class J,N,M store
+    class G guard
+    style L1 fill:#fafafa,stroke:#cbd5e1
+    style L2 fill:#fafafa,stroke:#cbd5e1
+    style L3 fill:#fafafa,stroke:#cbd5e1
+    style L4 fill:#fafafa,stroke:#cbd5e1
+    style T fill:#fafafa,stroke:#cbd5e1
+    style L5 fill:#fafafa,stroke:#cbd5e1
+    style L6 fill:#fafafa,stroke:#cbd5e1
